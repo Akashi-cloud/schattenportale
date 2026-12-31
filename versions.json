@@ -64,6 +64,11 @@
       "version": "1.12",
       "file": "schattenportale-1.12.html",
       "notes": "Vollbild"
+    },
+    {
+      "version": "1.13",
+      "file": "schattenportale-1.13.html",
+      "notes": "Storyline, Magier Zauber behoben etc."
     }
   ]
 }
