@@ -54,6 +54,11 @@
       "version": "1.10",
       "file": "schattenportale-1.10.html",
       "notes": "Monster verbesserung"
+    },
+    {
+      "version": "1.11",
+      "file": "schattenportale-1.11.html",
+      "notes": "Vollbild"
     }
   ]
 }
