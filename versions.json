@@ -24,6 +24,11 @@
       "version": "1.4",
       "file": "schattenportale-1.4.html",
       "notes": "Lifesteal ist nur noch auf Schwert"
+    },
+    {
+      "version": "1.5",
+      "file": "schattenportale-1.5.html",
+      "notes": "Lifesteal ist nur noch auf Schwert und Rasse"
     }
   ]
 }
