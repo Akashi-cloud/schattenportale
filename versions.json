@@ -69,6 +69,11 @@
       "version": "1.13",
       "file": "schattenportale-1.13.html",
       "notes": "Storyline, Magier Zauber behoben etc."
+    },
+    {
+      "version": "1.14",
+      "file": "schattenportale-1.14.html",
+      "notes": "Storyline mit Gesichte und neuer Skilltree"
     }
   ]
 }
