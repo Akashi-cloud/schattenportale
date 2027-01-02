@@ -104,6 +104,11 @@
       "version": "1.20",
       "file": "schattenportale-1.20.html",
       "notes": ""
+    },
+    {
+      "version": "1.21",
+      "file": "schattenportale-1.21.html",
+      "notes": "Skillpunkte Text ist woanders"
     }
   ]
 }
