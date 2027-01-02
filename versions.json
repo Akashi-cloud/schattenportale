@@ -94,6 +94,11 @@
       "version": "1.18",
       "file": "schattenportale-1.18.html",
       "notes": "Händler und neues im Debug Modus"
+    },
+    {
+      "version": "1.19",
+      "file": "schattenportale-1.19.html",
+      "notes": "Neues Haustier Modell"
     }
   ]
 }
