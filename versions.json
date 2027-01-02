@@ -89,6 +89,11 @@
       "version": "1.17",
       "file": "schattenportale-1.17.html",
       "notes": "Gildenwelt Coming Soon, Adventure Musik"
+    },
+    {
+      "version": "1.18",
+      "file": "schattenportale-1.18.html",
+      "notes": "Händler und neues im Debug Modus"
     }
   ]
 }
